@@ -36,7 +36,7 @@ window.REGALO = {
   sorpresas: [
     // ---- por fecha: se abren solas ese día ----
     { id: "d-20dic", fecha: "2026-12-20", tamano: "l", tipo: "foto", titulo: "9 meses de novios",
-      media: ["fotos/g05.webp", "fotos/q-paparazzi.webp"], texto: "primer 20 sin estar juntos gordita. 9 meses ya desde aquel viernes que te lo pedí de sorpresa. te amo, ya falta menos de lo que pensás\n\n9 meses gordita. te amo un montón. gracias por estar en el día a día. te extraño y te pienso todos los días, y no veo las horas de verte. aunque esto recién arranca, estoy realmente muy feliz de estar al lado tuyo. te pienso todos los días, te amo" },
+      media: ["fotos/g05.webp", "fotos/q-paparazzi.webp", "videos/v-paparazzi.mp4"], texto: "primer 20 sin estar juntos gordita. 9 meses ya desde aquel viernes que te lo pedí de sorpresa. te amo, ya falta menos de lo que pensás\n\n9 meses gordita. te amo un montón. gracias por estar en el día a día. te extraño y te pienso todos los días, y no veo las horas de verte. aunque esto recién arranca, estoy realmente muy feliz de estar al lado tuyo. te pienso todos los días, te amo" },
     { id: "d-navidad", fecha: "2026-12-24", tamano: "xl", tipo: "carta", titulo: "Navidad",
       media: "", texto: "feliz navidad miamor. este año brindo desde lejos pero estoy ahí con vos igual. comé por mí, abrazá a todos por mí y guardame un pedacito de pan dulce (sin fruta abrillantada jaja). te amo mucho\n\nfeliz navidad gordita, te amo un montón. y te prometo que el año que viene sí o sí pasamos las fiestas juntos" },
     { id: "d-anio", fecha: "2027-01-01", tamano: "xl", tipo: "foto", titulo: "Año nuevo",
@@ -179,6 +179,7 @@ window.REGALO = {
       { video: "videos/v59.mp4", poster: "videos/v59.webp", p: "¿Qué estaba pasando en este video?", o: ["Te estaba dando el regalo de tu cumple", "Estábamos en el casamiento", "Era Año Nuevo", "Volvías de Italia"], ok: 0 }
     ],
     quiz: [
+      { img: "fotos/q-recibida.webp", p: "El día de la recibida de tu prima me pasó algo con esta remera blanca. ¿Qué fue?", o: ["Me volqué Coca encima y nos fuimos a caminar para que se seque", "Me la manché con torta", "Me la prestó tu primo", "Se me rompió bailando"], ok: 0 },
       { img: "stickers/primer-sticker.webp", p: "¿Cuándo mandé este sticker?", o: ["Fue lo primero que te mandé por WhatsApp, antes del «hola»", "El día que nos pusimos de novios", "En Navidad", "Cuando volviste de Italia"], ok: 0 },
       // — de nuestro chat de WhatsApp —
       { p: "¿Quién manda más stickers?", o: ["Vos", "Yo", "Igual", "Ninguno"], ok: 0 },
@@ -233,6 +234,7 @@ window.REGALO = {
     ],
     // VERDADERO O FALSO — v: true / false
     vf: [
+      { img: "fotos/q-recibida.webp", p: "En la recibida de tu prima me volqué Coca en la remera blanca y me morí de vergüenza.", v: true },
       // — del chat —
       { p: "Nuestra segunda cita fue ir a ver Argentum al cine.", v: true },
       { p: "Para la primera cita yo te propuse ir a merendar al otro día.", v: true },
@@ -457,6 +459,7 @@ window.REGALO = {
   // ÁLBUM — todas nuestras fotos y videos. Se desbloquea una por cada juego que ganás (en "Lo mío").
   // También se usan en el memotest y en el rompecabezas del arcade.
   album: [
+    { video: "videos/v-paparazzi.mp4", mini: "videos/v-paparazzi.webp" },
     { video: "videos/v-matteo.mp4", mini: "videos/v-matteo.webp" },
     { video: "videos/v-perrito.mp4", mini: "videos/v-perrito.webp" },
     { img: "fotos/q-siesta.webp", mini: "fotos/aq-siesta.webp" },
