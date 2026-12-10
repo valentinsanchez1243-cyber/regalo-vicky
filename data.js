@@ -137,7 +137,7 @@ window.REGALO = {
       { img: "fotos/q-espejo.webp", p: "¿Quién es esta divina modelo hermosa?", o: ["Mi novia. todo bebé, todo", "Una modelo de instagram", "Una actriz de netflix", "La de una publicidad"], ok: 0 },
       { img: "fotos/q-paparazzi.webp", p: "¿Quién nos sacó esta foto de paparazzi?", o: ["Los primos", "Un fotógrafo", "Tu mamá", "Nadie, fue con temporizador"], ok: 0 },
       { img: "fotos/q-popstars.webp", p: "¿Qué número te tocó en el casting de Popstars?", o: ["2242", "1987", "3021", "2024"], ok: 0 },
-      { img: "fotos/q-jacuzzi.webp", p: "Señorita relajada en el jacuzzi. ¿Quién le sacó esta foto?", o: ["Yo, tu fotógrafo personal", "Una amiga", "Tu mamá", "Fue con temporizador"], ok: 0 },
+      { img: "fotos/q-jacuzzi.webp", p: "Señorita relajada en el jacuzzi. ¿Dónde fue esto?", o: ["En Calamuchita, en el cumple de mi papá", "En El Durazno", "En Carlos Paz", "En Brasil"], ok: 0 },
       { img: "fotos/q-termas.webp", p: "¿Dónde fue esta foto?", o: ["En El Durazno, en las termas", "En Carlos Paz", "En Candonga", "En Calamuchita"], ok: 0 },
       { img: "fotos/q-recibida.webp", p: "¿De qué día es esta foto mía?", o: ["De la recibida de tu prima", "De mi cumple", "De un casamiento", "De una sesión de fotos para KORD3"], ok: 0 },
       { img: "fotos/q-auto.webp", p: "¿Cómo está la señorita en esta foto?", o: ["Re linda, re bonita", "Enojada", "Cansada", "Con sueño"], ok: 0 },
@@ -155,8 +155,8 @@ window.REGALO = {
       { img: "fotos/f39.webp", p: "¿Dónde estábamos estudiando?", o: ["En la Siglo 21", "En la UNC", "En la biblioteca de Derecho", "En un café de Nueva Córdoba"], ok: 0 },
       { img: "fotos/f55.webp", p: "¿Dónde fue esta foto?", o: ["En el stand de White Box en la Siglo 21", "En una feria en Nueva Córdoba", "En El Durazno", "En un casamiento"], ok: 0 },
       { img: "fotos/f15.webp", p: "¿Qué hacías vos en este evento?", o: ["Estabas en el stand de White Box como sponsor y yo me acerqué", "Estabas de invitada y yo te acompañé", "Vendías ropa de KORD3", "Sacabas fotos para la facu"], ok: 0 },
-      { img: "fotos/g01.webp", p: "¿Dónde fue esta foto?", o: ["En Carlos Paz, cuando cumplimos un mes", "En El Durazno", "En Candonga", "En Villa General Belgrano"], ok: 0 },
-      { img: "fotos/g01.webp", p: "Ese día en Carlos Paz te enojaste. ¿Por qué?", o: ["Porque no fuimos en mi auto, porque yo no quería manejar", "Porque llegué tarde", "Porque me olvidé que cumplíamos un mes", "Porque no quise comer"], ok: 0 },
+      { img: "fotos/g01.webp", p: "¿Dónde fue esta foto?", o: ["En Carlos Paz, cuando cumplimos 6 meses", "En El Durazno", "En Candonga", "En Villa General Belgrano"], ok: 0 },
+      { img: "fotos/g01.webp", p: "Ese día en Carlos Paz te enojaste. ¿Por qué?", o: ["Porque no fuimos en mi auto, porque yo no quería manejar", "Porque llegué tarde", "Porque me olvidé que cumplíamos 6 meses", "Porque no quise comer"], ok: 0 },
       { img: "fotos/g01.webp", p: "¿Qué hicimos esa tarde en Carlos Paz?", o: ["Nos quedamos re lindo frente al lago", "Fuimos al casino", "Subimos a la aerosilla", "Nos fuimos al toque"], ok: 0 },
       { img: "fotos/g03.webp", p: "¿Adónde íbamos en esta foto?", o: ["A la Siglo, después de quedarnos a dormir en tu casa", "Al Durazno", "Al aeropuerto", "A Carlos Paz"], ok: 0 },
       { img: "fotos/g07.webp", p: "¿De dónde volvíamos en esta foto?", o: ["Del Durazno", "De Carlos Paz", "De Candonga", "Del aeropuerto"], ok: 0 },
@@ -246,7 +246,7 @@ window.REGALO = {
       { img: "fotos/f47.webp", p: "Esta foto con las máscaras de snorkel es en una playa.", v: false },
       { img: "fotos/f51.webp", p: "Esta foto del espejo del súper es en Walmart.", v: true },
       { p: "En el evento de White Box vos estabas en el stand como sponsor.", v: true },
-      { img: "fotos/g01.webp", p: "Cuando cumplimos un mes fuimos a Carlos Paz.", v: true },
+      { img: "fotos/g01.webp", p: "Cuando cumplimos 6 meses fuimos a Carlos Paz.", v: true },
       { img: "fotos/g01.webp", p: "En Carlos Paz te enojaste porque yo no quería manejar.", v: true },
       { img: "fotos/g04.webp", p: "Esta foto es del cumple de Ro.", v: true },
       { img: "fotos/g06.webp", p: "Esta noche fuimos a un mirador con Burger King.", v: false },
@@ -403,7 +403,7 @@ window.REGALO = {
     { titulo: "Antes de la primera cita", items: ["Me preguntaste qué hacía esa noche", "Te propuse merendar al otro día", "Vos querías ese sábado a la noche", "Fui a lo de Faquiani a buscar efectivo", "Me compré ropa", "Lavé el auto", "Te pasé a buscar"] },
     { titulo: "Cómo te pedí que seas mi novia", items: ["Armé una caja llena de cosas con un cuadrito", "El jueves te pusiste a llorar porque no te lo pedía", "Te dije que te lo iba a pedir el domingo", "Llegamos con la caja a tu depto nuevo", "Fuimos a hablar con tu papá", "Te lo pedí el viernes, de sorpresa"] },
     { titulo: "El día que conociste a mi familia", items: ["Te llamaron para sacar fotos para una tesis", "Llegaste más tarde a casa", "Te presenté a toda mi familia", "Fuimos a ver tocar la batería a la ex de mi hermano"] },
-    { titulo: "Nuestro primer mes", items: ["Cumplimos un mes", "Te enojaste porque no fuimos en mi auto", "Llegamos a Carlos Paz", "Pasamos la tarde frente al lago", "Vimos el atardecer"] },
+    { titulo: "Nuestros 6 meses", items: ["Cumplimos 6 meses", "Te enojaste porque no fuimos en mi auto", "Llegamos a Carlos Paz", "Pasamos la tarde frente al lago", "Vimos el atardecer"] },
     { titulo: "El viaje de Valen", items: ["Junta plata", "Saca el vuelo a Miami", "Se despide de Victoria", "Llega a Miami con siete amigos", "Vuelve y la abraza"] }
   ],
 
@@ -559,7 +559,7 @@ window.REGALO = {
       { p: "¿Qué tenía la caja para pedirte que seas mi novia?", o: ["Un montón de cosas y un cuadrito", "Un anillo", "Entradas para un recital", "Un perfume"], ok: 0 },
       { p: "¿Con quién fuimos a hablar el día que te pedí que seas mi novia?", o: ["Con tu papá", "Con tu mamá", "Con mi hermano", "Con nadie"], ok: 0 },
       { p: "¿Qué estabas inaugurando cuando te pedí que seas mi novia?", o: ["Tu depto nuevo, al lado de tu casa", "Tu estudio de abogada", "Tu auto nuevo", "Nada"], ok: 0 },
-      { p: "¿Por qué te enojaste el día que cumplimos un mes?", o: ["Porque no fuimos en mi auto, yo no quería manejar", "Porque llegué tarde", "Porque me olvidé", "Porque llovía"], ok: 0 },
+      { p: "¿Por qué te enojaste el día que cumplimos 6 meses?", o: ["Porque no fuimos en mi auto, yo no quería manejar", "Porque llegué tarde", "Porque me olvidé", "Porque llovía"], ok: 0 },
       { p: "¿Qué día venías a casa al principio, porque te quedaba de paso?", o: ["Los jueves", "Los lunes", "Los domingos", "Los martes"], ok: 0 }
     ]},
     { categoria: "Fotos", color: "#A98BD6", preguntas: [
@@ -569,7 +569,7 @@ window.REGALO = {
       { img: "fotos/g09.webp", p: "¿Dónde fue esta foto?", o: ["En la Siglo, cuando me llevaste a merendar a White Box", "En Vidón Bar", "En El Durazno", "En un café de Güemes"], ok: 0 },
       { img: "fotos/g22.webp", p: "¿Qué hacíamos acá?", o: ["Me fuiste a ver jugar al fútbol", "Fuimos a ver a Talleres", "Estábamos en un picnic", "Esperábamos un colectivo"], ok: 0 },
       { img: "fotos/g27.webp", p: "¿Dónde nos sacamos esta foto con las batas?", o: ["En las piletas climatizadas del Durazno", "En un spa de Carlos Paz", "En mi pileta", "En un hotel de Italia"], ok: 0 },
-      { img: "fotos/g48.webp", p: "¿Dónde vimos este atardecer?", o: ["En Carlos Paz, cuando cumplimos un mes", "En El Durazno", "En la Siglo", "En Candonga"], ok: 0 },
+      { img: "fotos/g48.webp", p: "¿Dónde vimos este atardecer?", o: ["En Carlos Paz, cuando cumplimos 6 meses", "En El Durazno", "En la Siglo", "En Candonga"], ok: 0 },
       { img: "fotos/g52.webp", p: "¿Qué estábamos haciendo acá?", o: ["Viendo una peli, acostados", "Estudiando", "Esperando el delivery", "Jugando a la Play"], ok: 0 }
     ]}
   ]
