@@ -1,7 +1,7 @@
 // Sirve la página de Vicky desde Bunny Storage (la clave de solo lectura vive en una variable de entorno).
 const BASE = "https://br.storage.bunnycdn.com/portafolio-valentin/VISCTORIA/para-vicky/";
 const TYPES = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8",
-  webmanifest: "application/manifest+json", webp: "image/webp", png: "image/png", jpg: "image/jpeg", mp4: "video/mp4", mp3: "audio/mpeg", json: "application/json" };
+  webmanifest: "application/manifest+json", webp: "image/webp", png: "image/png", jpg: "image/jpeg", mp4: "video/mp4", mp3: "audio/mpeg", m4a: "audio/mp4", ogg: "audio/ogg", webm: "video/webm", json: "application/json" };
 const CODE = /\.(html|js|css|webmanifest)$/;
 module.exports = async (req, res) => {
   let p = req.query.p; if (Array.isArray(p)) p = p.join("/");
