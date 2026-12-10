@@ -36,22 +36,22 @@ window.REGALO = {
   sorpresas: [
     // ---- por fecha: se abren solas ese día ----
     { id: "d-20dic", fecha: "2026-12-20", tamano: "l", tipo: "foto", titulo: "9 meses de novios",
-      media: "fotos/g05.webp", texto: "primer 20 sin estar juntos gordita. 9 meses ya desde aquel viernes que te lo pedí de sorpresa. te amo, ya falta menos de lo que pensás\n\n9 meses gordita. te amo un montón. gracias por estar en el día a día. te extraño y te pienso todos los días, y no veo las horas de verte. aunque esto recién arranca, estoy realmente muy feliz de estar al lado tuyo. te pienso todos los días, te amo" },
+      media: ["fotos/g05.webp", "fotos/q-paparazzi.webp"], texto: "primer 20 sin estar juntos gordita. 9 meses ya desde aquel viernes que te lo pedí de sorpresa. te amo, ya falta menos de lo que pensás\n\n9 meses gordita. te amo un montón. gracias por estar en el día a día. te extraño y te pienso todos los días, y no veo las horas de verte. aunque esto recién arranca, estoy realmente muy feliz de estar al lado tuyo. te pienso todos los días, te amo" },
     { id: "d-navidad", fecha: "2026-12-24", tamano: "xl", tipo: "carta", titulo: "Navidad",
       media: "", texto: "feliz navidad miamor. este año brindo desde lejos pero estoy ahí con vos igual. comé por mí, abrazá a todos por mí y guardame un pedacito de pan dulce (sin fruta abrillantada jaja). te amo mucho\n\nfeliz navidad gordita, te amo un montón. y te prometo que el año que viene sí o sí pasamos las fiestas juntos" },
     { id: "d-anio", fecha: "2027-01-01", tamano: "xl", tipo: "foto", titulo: "Año nuevo",
-      media: "fotos/g26.webp", audio: "audios/anio-nuevo.m4a", texto: "el año pasado me diste esta notita pa abrir en año nuevo cuando yo estaba en el sur. ahora me toca a mí: feliz 2027 gordita. que sea el año de volver al durazno, de más viajes y de muchas más fotos juntos. yo a vos te amo\n\ngracias por este año increíble, fue uno de los años más lindos de mi vida. gracias a vos, gracias por todo. te dejé un audio, escuchalo 🥹" },
+      media: ["fotos/g26.webp", "fotos/q-estrellas.webp"], audio: "audios/anio-nuevo.m4a", texto: "el año pasado me diste esta notita pa abrir en año nuevo cuando yo estaba en el sur. ahora me toca a mí: feliz 2027 gordita. que sea el año de volver al durazno, de más viajes y de muchas más fotos juntos. yo a vos te amo\n\ngracias por este año increíble, fue uno de los años más lindos de mi vida. gracias a vos, gracias por todo. te dejé un audio, escuchalo 🥹" },
     { id: "d-3ene", fecha: "2027-01-03", tamano: "l", tipo: "foto", titulo: "Para vos, la mejor tía",
       media: ["fotos/s-3ene-1.webp", "fotos/s-3ene-2.webp"],
       texto: "hola gordita. este día lo puse especial porque sé lo que significan para vos estos días. no sé si la pili ya se fue o no, pero supongo que debe ser un día medio bajón.\n\nfeliz cumple a matteo 🥺 estoy seguro de que sos la mejor tía y madrina del mundo, y que él siempre te va a amar. capaz estás medio bajón, capaz que no, debe ser difícil, no lo sé. pero el amor que le tenés sorprende.\n\nquedate con lo lindo que fue este mes. dieron todo por estar con ellos y fue algo increíble. la vida a veces es injusta o dura en estos casos, pero me sorprendió el amor que diste todo este mes, cómo querés a tu familia, a la pili, a filipo y a matteo. cada vez que se ven refuerzan esa unión.\n\nes triste, pero quedate con lo lindo de haber podido vivir este mes. siempre voy a estar. te amo" },
     { id: "d-20ene", fecha: "2027-01-20", tamano: "m", tipo: "foto", titulo: "10 meses de novios",
-      media: "fotos/g48.webp", texto: "10 meses con la chica más linda y más hermosa, de la que me enamoro todos los días. 10 como messi. 10 como la remera de matteo que trajo la primera vez que vino. 10 besos te daría ahora. te amo\n\neste atardecer en carlos paz… ese día te enojaste porque no quise manejar jaja. igual fue de los días más lindos. alta cita" },
-    { id: "d-sanvalentin", fecha: "2027-02-14", tamano: "xl", tipo: "carta", titulo: "San Valentín",
-      media: "", texto: "feliz día de los enamorados gordita. desde aquel tiktok rapeando no paré de pensar en vos. sos lo más lindo que tengo, te amo\n\nen realidad hoy es mi día jaja, pero te sigo amando igual, porque me enamoro de vos todos los días, hermosa mía de mi corazón. te extraño un montón y ya queda menos. te juro por dios que te extraño mucho y que te amo un montón" },
+      media: ["fotos/g48.webp", "fotos/g01.webp"], texto: "10 meses con la chica más linda y más hermosa, de la que me enamoro todos los días. 10 como messi. 10 como la remera de matteo que trajo la primera vez que vino. 10 besos te daría ahora. te amo\n\neste atardecer en carlos paz… ese día te enojaste porque no quise manejar jaja. igual fue de los días más lindos. alta cita" },
+    { id: "d-sanvalentin", fecha: "2027-02-14", tamano: "xl", tipo: "foto", titulo: "San Valentín",
+      media: ["fotos/f41.webp", "fotos/q-espejo.webp"], texto: "feliz día de los enamorados gordita. desde aquel tiktok rapeando no paré de pensar en vos. sos lo más lindo que tengo, te amo\n\nen realidad hoy es mi día jaja, pero te sigo amando igual, porque me enamoro de vos todos los días, hermosa mía de mi corazón. te extraño un montón y ya queda menos. te juro por dios que te extraño mucho y que te amo un montón" },
     { id: "d-20feb", fecha: "2027-02-20", tamano: "m", tipo: "foto", titulo: "11 meses de novios",
-      media: "fotos/g27.webp", texto: "11 meses de puro amor. te amo un montón, bebé. cada día estoy más enamorado de vos y cada vez te pienso más" },
+      media: ["fotos/g27.webp", "fotos/q-termas.webp"], texto: "11 meses de puro amor. te amo un montón, bebé. cada día estoy más enamorado de vos y cada vez te pienso más" },
     { id: "d-20mar", fecha: "2027-03-20", tamano: "xl", tipo: "foto", titulo: "Nuestro primer aniversario",
-      media: "fotos/f05.webp", texto: "un año. nuestra primera foto, la que yo no me quería sacar jaja. siete meses tardé en pedírtelo y fue la mejor decisión de mi vida. feliz aniversario miamor, yo a vos te amo" },
+      media: ["fotos/f05.webp", "fotos/g20.webp", "fotos/g18.webp"], texto: "un año. nuestra primera foto, la que yo no me quería sacar jaja. siete meses tardé en pedírtelo y fue la mejor decisión de mi vida. feliz aniversario miamor, yo a vos te amo" },
 
     // ---- por moneditas: todas se pueden hacer a distancia ----
     { id: "v-videollamada", costo: 3,   tamano: "s",  tipo: "vale",  titulo: "Videollamada cuando quieras",
@@ -452,11 +452,22 @@ window.REGALO = {
   ],
 
   // MEMOTEST — fotos cuadradas de nosotros (elige al azar de todas)
-  memotest: ["fotos/a01.webp", "fotos/a02.webp", "fotos/a03.webp", "fotos/a04.webp", "fotos/a05.webp", "fotos/a06.webp", "fotos/a07.webp", "fotos/a08.webp", "fotos/a09.webp", "fotos/a10.webp", "fotos/a11.webp", "fotos/a12.webp", "fotos/a13.webp", "fotos/a14.webp", "fotos/a15.webp", "fotos/a17.webp", "fotos/a18.webp", "fotos/a19.webp", "fotos/a20.webp", "fotos/a22.webp", "fotos/a24.webp", "fotos/a26.webp", "fotos/a27.webp", "fotos/a28.webp", "fotos/a29.webp", "fotos/a30.webp", "fotos/a31.webp", "fotos/a33.webp", "fotos/a34.webp", "fotos/a36.webp", "fotos/a38.webp", "fotos/a39.webp", "fotos/a40.webp", "fotos/a41.webp", "fotos/a42.webp", "fotos/a43.webp", "fotos/a44.webp", "fotos/a46.webp", "fotos/a47.webp", "fotos/a48.webp", "fotos/a49.webp", "fotos/a51.webp", "fotos/a52.webp", "fotos/a53.webp", "fotos/a54.webp", "fotos/a55.webp", "fotos/a63.webp"],
+  memotest: ["fotos/a01.webp", "fotos/a02.webp", "fotos/a03.webp", "fotos/a04.webp", "fotos/a05.webp", "fotos/a06.webp", "fotos/a07.webp", "fotos/a08.webp", "fotos/a09.webp", "fotos/a10.webp", "fotos/a11.webp", "fotos/a12.webp", "fotos/a13.webp", "fotos/a14.webp", "fotos/a15.webp", "fotos/a17.webp", "fotos/a18.webp", "fotos/a19.webp", "fotos/a20.webp", "fotos/a22.webp", "fotos/a24.webp", "fotos/a26.webp", "fotos/a27.webp", "fotos/a28.webp", "fotos/a29.webp", "fotos/a30.webp", "fotos/a31.webp", "fotos/a33.webp", "fotos/a34.webp", "fotos/a36.webp", "fotos/a38.webp", "fotos/a39.webp", "fotos/a40.webp", "fotos/a41.webp", "fotos/a42.webp", "fotos/a43.webp", "fotos/a44.webp", "fotos/a46.webp", "fotos/a47.webp", "fotos/a48.webp", "fotos/a49.webp", "fotos/a51.webp", "fotos/a52.webp", "fotos/a53.webp", "fotos/a54.webp", "fotos/a55.webp", "fotos/a63.webp", "fotos/aq-siesta.webp", "fotos/aq-patio.webp", "fotos/aq-estrellas.webp", "fotos/aq-volante.webp", "fotos/aq-espejo.webp", "fotos/aq-paparazzi.webp", "fotos/aq-popstars.webp", "fotos/aq-jacuzzi.webp", "fotos/aq-termas.webp", "fotos/aq-recibida.webp", "fotos/aq-auto.webp"],
 
   // ÁLBUM — todas nuestras fotos y videos. Se desbloquea una por cada juego que ganás (en "Lo mío").
   // También se usan en el memotest y en el rompecabezas del arcade.
   album: [
+    { img: "fotos/q-siesta.webp", mini: "fotos/aq-siesta.webp" },
+    { img: "fotos/q-patio.webp", mini: "fotos/aq-patio.webp" },
+    { img: "fotos/q-estrellas.webp", mini: "fotos/aq-estrellas.webp" },
+    { img: "fotos/q-volante.webp", mini: "fotos/aq-volante.webp" },
+    { img: "fotos/q-espejo.webp", mini: "fotos/aq-espejo.webp" },
+    { img: "fotos/q-paparazzi.webp", mini: "fotos/aq-paparazzi.webp" },
+    { img: "fotos/q-popstars.webp", mini: "fotos/aq-popstars.webp" },
+    { img: "fotos/q-jacuzzi.webp", mini: "fotos/aq-jacuzzi.webp" },
+    { img: "fotos/q-termas.webp", mini: "fotos/aq-termas.webp" },
+    { img: "fotos/q-recibida.webp", mini: "fotos/aq-recibida.webp" },
+    { img: "fotos/q-auto.webp", mini: "fotos/aq-auto.webp" },
     { img: "fotos/g28.webp", mini: "fotos/a28.webp" },
     { img: "fotos/g30.webp", mini: "fotos/a30.webp" },
     { img: "fotos/g19.webp", mini: "fotos/a19.webp" },
