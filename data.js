@@ -42,7 +42,7 @@ window.REGALO = {
     { id: "d-anio", fecha: "2027-01-01", tamano: "xl", tipo: "foto", titulo: "Año nuevo",
       media: ["fotos/g26.webp", "fotos/q-estrellas.webp"], audio: "audios/anio-nuevo.m4a", texto: "el año pasado me diste esta notita pa abrir en año nuevo cuando yo estaba en el sur. ahora me toca a mí: feliz 2027 gordita. que sea el año de volver al durazno, de más viajes y de muchas más fotos juntos. yo a vos te amo\n\ngracias por este año increíble, fue uno de los años más lindos de mi vida. gracias a vos, gracias por todo. te dejé un audio, escuchalo 🥹" },
     { id: "d-3ene", fecha: "2027-01-03", tamano: "l", tipo: "foto", titulo: "Para vos, la mejor tía",
-      media: ["fotos/s-3ene-1.webp", "fotos/s-3ene-2.webp"],
+      media: ["fotos/s-3ene-1.webp", "fotos/s-3ene-2.webp", "videos/v-matteo.mp4"],
       texto: "hola gordita. este día lo puse especial porque sé lo que significan para vos estos días. no sé si la pili ya se fue o no, pero supongo que debe ser un día medio bajón.\n\nfeliz cumple a matteo 🥺 estoy seguro de que sos la mejor tía y madrina del mundo, y que él siempre te va a amar. capaz estás medio bajón, capaz que no, debe ser difícil, no lo sé. pero el amor que le tenés sorprende.\n\nquedate con lo lindo que fue este mes. dieron todo por estar con ellos y fue algo increíble. la vida a veces es injusta o dura en estos casos, pero me sorprendió el amor que diste todo este mes, cómo querés a tu familia, a la pili, a filipo y a matteo. cada vez que se ven refuerzan esa unión.\n\nes triste, pero quedate con lo lindo de haber podido vivir este mes. siempre voy a estar. te amo" },
     { id: "d-20ene", fecha: "2027-01-20", tamano: "m", tipo: "foto", titulo: "10 meses de novios",
       media: ["fotos/g48.webp", "fotos/g01.webp"], texto: "10 meses con la chica más linda y más hermosa, de la que me enamoro todos los días. 10 como messi. 10 como la remera de matteo que trajo la primera vez que vino. 10 besos te daría ahora. te amo\n\neste atardecer en carlos paz… ese día te enojaste porque no quise manejar jaja. igual fue de los días más lindos. alta cita" },
@@ -457,6 +457,8 @@ window.REGALO = {
   // ÁLBUM — todas nuestras fotos y videos. Se desbloquea una por cada juego que ganás (en "Lo mío").
   // También se usan en el memotest y en el rompecabezas del arcade.
   album: [
+    { video: "videos/v-matteo.mp4", mini: "videos/v-matteo.webp" },
+    { video: "videos/v-perrito.mp4", mini: "videos/v-perrito.webp" },
     { img: "fotos/q-siesta.webp", mini: "fotos/aq-siesta.webp" },
     { img: "fotos/q-patio.webp", mini: "fotos/aq-patio.webp" },
     { img: "fotos/q-estrellas.webp", mini: "fotos/aq-estrellas.webp" },

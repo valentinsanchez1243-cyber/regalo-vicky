@@ -322,7 +322,7 @@ function media(x) {
     if (/iframe\.mediadelivery\.net|video\.bunnycdn\.com/.test(m)) return `<div class="video"><iframe src="${esc(m)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe></div>`;
     return `<div class="video"><video src="${esc(m)}" controls playsinline preload="metadata"></video></div>`;
   }
-  const one = (src, i) => `<div class="photo"${i ? ` style="--rot:${i % 2 ? 2.2 : -2.4}deg"` : ""}><img src="${esc(src)}" alt="" decoding="async" onerror="this.outerHTML='<div class=missing>No encuentro esta foto</div>'"></div>`;
+  const one = (src, i) => /\.(mp4|mov|webm)$/i.test(src) ? `<div class="video"><video src="${esc(src)}" controls playsinline preload="metadata"></video></div>` : `<div class="photo"${i ? ` style="--rot:${i % 2 ? 2.2 : -2.4}deg"` : ""}><img src="${esc(src)}" alt="" decoding="async" onerror="this.outerHTML='<div class=missing>No encuentro esta foto</div>'"></div>`;
   return Array.isArray(m) ? `<div class="photos">${m.map(one).join("")}</div>` : one(m, 0);
 }
 function openContent(x) {
