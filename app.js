@@ -79,6 +79,7 @@ function openSheet(html, full = false) {
   overlay.hidden = false; document.body.style.overflow = "hidden"; sheet.scrollTop = 0;
 }
 function closeSheet() {
+  if (window.__sAu) { window.__sAu.pause(); window.__sAu = null; }
   overlay.hidden = true; sheet.innerHTML = ""; document.body.style.overflow = "";
   Game.stop(); clearInterval(clockT); if (onClose) { const f = onClose; onClose = null; f(); } render();
 }
@@ -333,9 +334,18 @@ function openContent(x) {
   const wa = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(`Hola amor, quiero canjear mi vale: "${x.titulo}"`)}`;
   openSheet(`<article class="letter reveal">${SEAL}
     <div class="letter-k">${esc(k)}</div><h2>${esc(x.titulo)}</h2>
-    ${media(x)}<p class="letter-text">${esc(x.texto)}</p><p class="letter-sign">${esc(C.de)}</p></article>
+    ${media(x)}${x.audio ? `<div class="q-audio s-audio"><button class="q-play" id="splay" aria-label="Escuchar mi audio">${ico("playf")}</button><div class="q-wave"><i id="sprog"></i></div><span class="q-time" id="stime">tocá para escuchar</span></div>` : ""}<p class="letter-text">${esc(x.texto)}</p><p class="letter-sign">${esc(C.de)}</p></article>
     ${x.tipo === "vale" ? (used ? `<p class="need" style="text-align:center;margin-top:16px">Lo canjeaste el ${parts(used).d} de ${parts(used).m}.</p>`
       : `<div class="btn-row"><a class="btn" href="${wa}" target="_blank" rel="noopener" data-use="${x.id}">${ico("msg")} Canjear por WhatsApp</a></div>`) : ""}`);
+  if (x.audio) {
+    const au = window.__sAu = new Audio(x.audio), pb = $("#splay"), pr = $("#sprog"), tm = $("#stime");
+    au.preload = "metadata";
+    const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+    pb.addEventListener("click", () => { if (au.paused) au.play().catch(() => {}); else au.pause(); });
+    au.addEventListener("play", () => { pb.innerHTML = ico("pause"); pb.classList.add("on"); });
+    au.addEventListener("pause", () => { pb.innerHTML = ico("playf"); pb.classList.remove("on"); });
+    au.addEventListener("timeupdate", () => { if (au.duration) { pr.style.transform = `scaleX(${au.currentTime / au.duration})`; tm.textContent = `${fmt(au.currentTime)} / ${fmt(au.duration)}`; } });
+  }
   if (first) petals(24);
 }
 
