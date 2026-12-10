@@ -136,6 +136,8 @@ window.REGALO = {
       { img: "fotos/q-volante.webp", p: "¿Qué cara es esta?", o: ["Cara de «dame un beso»", "Cara de enojada", "Cara de dormida", "Cara de seria"], ok: 0 },
       { img: "fotos/q-espejo.webp", p: "¿Quién es esta divina modelo hermosa?", o: ["Mi novia. todo bebé, todo", "Una modelo de instagram", "Una actriz de netflix", "La de una publicidad"], ok: 0 },
       { img: "fotos/q-paparazzi.webp", p: "¿Quién nos sacó esta foto de paparazzi?", o: ["Los primos", "Un fotógrafo", "Tu mamá", "Nadie, fue con temporizador"], ok: 0 },
+      { img: "fotos/q-popstars.webp", p: "¿Qué número te tocó en el casting de Popstars?", o: ["2242", "1987", "3021", "2024"], ok: 0 },
+      { img: "fotos/q-jacuzzi.webp", p: "Señorita relajada en el jacuzzi. ¿Quién le sacó esta foto?", o: ["Yo, tu fotógrafo personal", "Una amiga", "Tu mamá", "Fue con temporizador"], ok: 0 },
       { img: "fotos/f14.webp", p: "¿Dónde fue esta foto?", o: ["El Durazno", "Candonga", "Calamuchita", "Carlos Paz"], ok: 0 },
       { img: "fotos/f41.webp", p: "En esta playita te dije algo que siempre nos acordamos. ¿Qué te dije, textual?", o: ["«yo a vos te amo»", "«te amo mucho»", "«sos lo más lindo que me pasó»", "«qué linda que estás»"], ok: 0 },
       { img: "fotos/f42.webp", p: "¿Dónde fue esta foto?", o: ["En El Durazno", "En Vidón Bar", "En mi casa", "En Calamuchita"], ok: 0 },
