@@ -37,8 +37,8 @@ window.REGALO = {
     // ---- por fecha: se abren solas ese día ----
     { id: "d-20dic", fecha: "2026-12-20", tamano: "l", tipo: "foto", titulo: "9 meses de novios",
       media: "fotos/g05.webp", texto: "primer 20 sin estar juntos gordita. 9 meses ya desde aquel viernes que te lo pedí de sorpresa. te amo, ya falta menos de lo que pensás\n\n9 meses gordita. te amo un montón. gracias por estar en el día a día. te extraño y te pienso todos los días, y no veo las horas de verte. aunque esto recién arranca, estoy realmente muy feliz de estar al lado tuyo. te pienso todos los días, te amo" },
-    { id: "d-navidad", fecha: "2026-12-24", tamano: "xl", tipo: "foto", titulo: "Navidad",
-      media: "fotos/s-navidad.webp", texto: "feliz navidad gordita, te amo un montón. y te prometo que el año que viene sí o sí pasamos las fiestas juntos" },
+    { id: "d-navidad", fecha: "2026-12-24", tamano: "xl", tipo: "carta", titulo: "Navidad",
+      media: "", texto: "feliz navidad miamor. este año brindo desde lejos pero estoy ahí con vos igual. comé por mí, abrazá a todos por mí y guardame un pedacito de pan dulce (sin fruta abrillantada jaja). te amo mucho\n\nfeliz navidad gordita, te amo un montón. y te prometo que el año que viene sí o sí pasamos las fiestas juntos" },
     { id: "d-anio", fecha: "2027-01-01", tamano: "xl", tipo: "foto", titulo: "Año nuevo",
       media: "fotos/g26.webp", audio: "audios/anio-nuevo.m4a", texto: "el año pasado me diste esta notita pa abrir en año nuevo cuando yo estaba en el sur. ahora me toca a mí: feliz 2027 gordita. que sea el año de volver al durazno, de más viajes y de muchas más fotos juntos. yo a vos te amo\n\ngracias por este año increíble, fue uno de los años más lindos de mi vida. gracias a vos, gracias por todo. te dejé un audio, escuchalo 🥹" },
     { id: "d-3ene", fecha: "2027-01-03", tamano: "l", tipo: "foto", titulo: "Para vos, la mejor tía",
@@ -130,6 +130,7 @@ window.REGALO = {
     foto: [
       { video: "videos/v56.mp4", poster: "videos/v56.webp", p: "¿Para quién estábamos armando este mueble?", o: ["Para Matteo, tu sobrino", "Para mi hermana", "Para nosotros", "Para tu mamá"], ok: 0 },
       { video: "videos/v60.mp4", poster: "videos/v60.webp", p: "¿De qué día es este video?", o: ["De la recibida de tu prima en Villa Allende", "Del viaje al Durazno", "De cuando te fui a visitar a Candonga", "De un cumple en mi casa"], ok: 0 },
+      { img: "fotos/q-siesta.webp", p: "Te mandé esta siesta desde Maragogi, en Brasil. ¿Qué me contestaste?", o: ["«DOBLADO»", "«qué lindo dormís»", "«despertate gordo»", "«amo esa cama»"], ok: 0 },
       { img: "fotos/f14.webp", p: "¿Dónde fue esta foto?", o: ["El Durazno", "Candonga", "Calamuchita", "Carlos Paz"], ok: 0 },
       { img: "fotos/f41.webp", p: "En esta playita te dije algo que siempre nos acordamos. ¿Qué te dije, textual?", o: ["«yo a vos te amo»", "«te amo mucho»", "«sos lo más lindo que me pasó»", "«qué linda que estás»"], ok: 0 },
       { img: "fotos/f42.webp", p: "¿Dónde fue esta foto?", o: ["En El Durazno", "En Vidón Bar", "En mi casa", "En Calamuchita"], ok: 0 },

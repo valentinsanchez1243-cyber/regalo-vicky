@@ -406,7 +406,7 @@ const JUEGOS = (() => {
     const dificultad = n <= total * .3 ? "facil" : n <= total * .7 ? "media" : "dificil";
     const g = { id: "g" + n, n, tipo, dificultad, premio: tipo === "jefe" ? pr.jefe + (dificultad === "dificil" ? 4 : dificultad === "media" ? 2 : 0) : pr[dificultad] };
     if (tipo === "quiz") g.preguntas = slice(Q.quiz, k, 5, 11);
-    else if (tipo === "foto") g.preguntas = slice(Q.foto, k, 3, 99);
+    else if (tipo === "foto") g.preguntas = slice(Q.foto, k, Math.max(3, Math.ceil((Q.foto || []).length / MEZCLA.foto)), 99); /* que entren todas las fotos */
     else if (tipo === "audio") g.preguntas = slice(Q.audio, k, 2, 101);
     else if (tipo === "vf") g.preguntas = slice(Q.vf, k, 6, 22);
     else if (tipo === "quien") g.preguntas = slice(Q.quien, k, 6, 33);
