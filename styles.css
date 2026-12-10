@@ -740,3 +740,9 @@ button:not(:disabled):active,.card:active{transition:transform .12s;transform:sc
 .gsec-h small{flex-basis:100%;font-family:var(--f-sans,inherit);font-size:13px;color:var(--ink-2);letter-spacing:.02em;margin-left:44px;margin-top:-4px}
 .orbs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:14px 8px}
 @media (min-width:768px){.orbs-grid{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:18px 12px}.gsec{padding:20px 22px 22px}}
+
+/* varias fotos en una carta */
+.photos{display:flex;flex-direction:column;gap:6px;margin:4px auto 22px}
+.photos .photo{margin:0 auto;transform:rotate(var(--rot,-1.5deg))}
+@media (min-width:640px){.photos{flex-direction:row;justify-content:center;gap:0}.photos .photo{max-width:300px;margin:0 -10px}.photos .photo:nth-child(2){margin-top:26px}}
+.letter-text{white-space:pre-line}
