@@ -1,6 +1,5 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/api/f?p=index.html" },
     { "source": "/((?!api/).*)", "destination": "/api/f?p=$1" }
   ]
 }
