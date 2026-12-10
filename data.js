@@ -41,6 +41,8 @@ window.REGALO = {
       media: "", texto: "feliz navidad miamor. este año brindo desde lejos pero estoy ahí con vos igual. comé por mí, abrazá a todos por mí y guardame un pedacito de pan dulce (sin fruta abrillantada jaja). te amo mucho" },
     { id: "d-anio", fecha: "2027-01-01", tamano: "xl", tipo: "foto", titulo: "Año nuevo",
       media: "fotos/g26.webp", texto: "el año pasado me diste esta notita pa abrir en año nuevo cuando yo estaba en el sur. ahora me toca a mí: feliz 2027 gordita. que sea el año de volver al durazno, de más viajes y de muchas más fotos juntos. yo a vos te amo" },
+    { id: "d-3ene", fecha: "2027-01-03", tamano: "m", tipo: "carta", titulo: "3 de enero",
+      media: "", texto: "hoy es 3 de enero y te quería dejar algo. te amo gordita" },
     { id: "d-reyes", fecha: "2027-01-06", tamano: "s", tipo: "vale", titulo: "Los Reyes te dejaron algo",
       texto: "dejaste los zapatitos? los reyes dicen que te toca un delivery de lo que quieras pagado por mí. canjealo hoy be" },
     { id: "d-20ene", fecha: "2027-01-20", tamano: "m", tipo: "foto", titulo: "10 meses de novios",
